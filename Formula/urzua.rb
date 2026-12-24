@@ -3,17 +3,17 @@ class Urzua < Formula
   homepage "https://github.com/urzuahq/urzua"
   # The Linux archive is the default so every OS and CPU resolves a url, which
   # Homebrew requires; depends_on then refuses the CPUs with no build.
-  url "https://github.com/urzuahq/urzua/releases/download/v0.5.1/urzua-x86_64-unknown-linux-gnu.tar.gz"
-  version "0.5.1"
-  sha256 "ab893101cab9228377d0689a5c504a489840acb7e4e8d679836cedbdac675ba9"
+  url "https://github.com/urzuahq/urzua/releases/download/v0.5.2/urzua-x86_64-unknown-linux-gnu.tar.gz"
+  version "0.5.2"
+  sha256 "56ec2ee85e0e66268195d0fd83335f217a1303b281149029b44d2cd9f5e1c60c"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/urzuahq/urzua/releases/download/v0.5.1/urzua-aarch64-apple-darwin.tar.gz"
-      sha256 "caa5e2a954d5aa37ba461b98d83d590fb68d2bf74541234a4015ee9cb16a4f22"
+      url "https://github.com/urzuahq/urzua/releases/download/v0.5.2/urzua-aarch64-apple-darwin.tar.gz"
+      sha256 "4f8fedbc40beb0109f0b1f8ccc9dc039d9c6d9697931bd3f66101a8080b4fb95"
     end
   end
 
